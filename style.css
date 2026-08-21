@@ -1,0 +1,240 @@
+*{
+    padding:0;
+    margin:0;
+    box-sizing : border-box;
+
+}
+.navbar{
+    background-color: white;
+}
+.navbar-brand{
+    font-size:2rem;
+    color:black;
+    font-family: "Fontdiner Swanky", serif;
+
+}
+.navbar-brand:hover{
+    color:black;
+}
+.nav-link{
+    margin-right:10px;
+    margin-left:10px;
+    color:black;
+    text-transform:uppercase;
+
+}
+.nav-link:hover{
+    color:black;
+
+}
+.search{
+    height:40px;
+    width:80%;
+    border-radius:60px;
+    outline:none;
+    margin-right:-35px;
+    border:2px solid  palevioletred;
+
+}
+.btn0{
+    height:40px;
+    width:40%;
+    outline:none;
+    border:none;
+    background: black;
+    color:brown;
+    font-weight:700;
+    border-radius :60px;
+}
+
+
+
+.main{
+    background:url(./images/flow4.webp)no-repeat;
+    background-size:cover;
+    height:50vh;
+    width:50;
+    background-position:50% 50%;
+}
+.main h1{
+    font-size:4rpm;
+    font-weight:700;
+    font-family: "Fontdiner Swanky", serif;
+    justify-content:center;
+}
+.btn1{
+    height:45px;
+    width:35%;
+    border:none;
+    outline:none;
+    background-color:black;
+    color:white;
+    font-weight:700;
+    border-radius:60px;
+
+}
+.h1{
+    font-weight: 700;
+}
+.card {
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+    transition: 0.3s;
+    border-radius: 20px;
+    overflow:hidden;
+    background-color: pink;
+}
+
+.card:hover {
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.3);
+    transform: translateY(-5px);
+}
+.lavishly-yours-regular {
+  font-family: "Lavishly Yours", cursive;
+  font-weight: 400;
+  font-style: normal;
+}
+.banner-img {
+    width: 100%;
+    height: 500px;
+    object-fit: cover;
+    object-position: center;
+    display: block;
+}
+
+footer {
+    background-color: #1f3d32;
+    color: white;
+    margin-top:30px;
+}
+.about{
+    background:url(./images/textbanner1.jpg)no-repeat;
+    background-size:cover;
+    height:50vh;
+    width:50;
+    background-position:50% 50%;
+    font-family: Georgia, serif;
+     font-weight: bold;
+     font-style:italic;
+     
+}
+.about-text{
+    color:white;
+    font-size:large;
+    text-align: justify;
+   justify-content: center;
+    
+}
+section.vision{
+    background-color: light yellow;
+}
+
+.vision h1,
+.mission h1 {
+  font-family: Georgia, serif;
+  font-weight: bold;
+  font-style:italic;
+}
+.mission,
+.vision {
+  font-style: italic;
+}
+
+.products .card {
+  height: 400px;
+  width:100%;                                                                                                                                                                                                                                                                                                                                                                            
+}
+
+.products .card img {
+  height: 300px;
+  object-fit: cover;
+}
+.product.h1{
+    font-size: medium;
+}
+.favorite .card {
+    height: 220px;
+    width:100%;
+}
+.favorite .card img{
+    height: 220px;
+    width:100%;
+}
+.btn2{
+    height:45px;
+    width:30%;
+    border:none;
+    outline:none;
+    background-color:burlywood;
+    color:black;
+    font-weight:bold;
+    border-radius:25px;
+
+}
+.btn2:hover{
+    background-color:red;
+}
+
+.services h1 {
+    margin-bottom: 30px;
+    font-weight: bold;
+}
+
+.faq-title {
+    text-align: center;
+    margin-bottom: 30px;
+    font-weight: bold;
+}
+
+
+.accordion-button:not(.collapsed) {
+    color: white;
+    background-color:palevioletred;
+
+}
+.accordion-item{
+    border:none;
+}
+.accordion-body{
+   background-color: whitesmoke;
+}
+.btn3{
+    background-color: white;
+    height:45px;
+    width:30%;
+    border:none;
+    outline:none;
+    color:black;
+    font-weight:bold;
+}
+
+.flower-card {
+    background-color: #fff0f5;
+}
+.flower-card img {
+    height: 250px;
+    width: 100%;
+    object-fit: cover;
+}
+.favorite{
+     background-color: #fff0f5;
+    
+}
+
+.favorite h1 {
+    font-family: "Pinyon Script" !important;
+    font-size: 50px;
+    font-weight: 400;
+}
+
+.flower-card h1 {
+    font-family: "Pinyon Script" !important;
+    font-size: 40px;
+    font-weight: 300;
+}
+.icons i {
+    font-size: 30px;
+    color: #333;
+    cursor: pointer;
+    margin-left: 15px;
+}
+  
